@@ -1,0 +1,13 @@
+:root { --bg: #f6f5f1; --fg: #1c1c1a; --muted: #5d5b55; --rule: #d9d6cc; --accent: #1c1c1a; color-scheme: light; }
+@media (prefers-color-scheme: dark) { :root { --bg: #161615; --fg: #ecebe6; --muted: #a3a199; --rule: #3a3935; --accent: #ecebe6; color-scheme: dark; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 Georgia, "Times New Roman", serif; }
+main { max-width: 40rem; margin: 0 auto; padding: 3rem max(16px, env(safe-area-inset-right, 0px)) 4rem max(16px, env(safe-area-inset-left, 0px)); }
+.band { background: var(--fg); color: var(--bg); padding: 0.9rem 1.1rem; border-radius: 12px; font-family: ui-monospace, Menlo, monospace; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; }
+h1 { font-size: 1.9rem; line-height: 1.2; margin: 1.6rem 0 0.4rem; text-wrap: balance; }
+h2 { font-size: 1.15rem; margin: 2rem 0 0.4rem; padding-top: 0.8rem; border-top: 1px dotted var(--rule); }
+p, li { color: var(--fg); }
+.muted { color: var(--muted); font-size: 0.92rem; }
+a { color: var(--accent); }
+code { font-family: ui-monospace, Menlo, monospace; font-size: 0.9em; }
+ul { padding-left: 1.2rem; }
